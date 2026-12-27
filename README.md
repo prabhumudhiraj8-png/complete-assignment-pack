@@ -1,4 +1,4 @@
 
-Employee Management system- Git Workflow Practice
+Complete Git and Full Stack Deployment Assignment
 
-A Python-based Employee Management System developed to practice professional Git and GitHub workflows. The project includes employee and department management, salary calculations, and input validation. It demonstrates Git repository setup, meaningful commits, branching, pulling, rebasing, Pull Requests, code reviews, and merging.
+A comprehensive hands-on assignment covering Git and GitHub operations, including Fetch, Pull, Rebase, repository management, and GitHub Actions workflows. It also includes a Student Performance Prediction project architecture, GitHub Pages deployment, React portfolio deployment using Vercel, FastAPI backend deployment using Render, React–FastAPI integration, deployment troubleshooting, and interview questions with answers.
